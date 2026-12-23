@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://scrawls.dev">Try it on scrawls.dev</a> ·
-  <a href="https://areguig.github.io/scrawl-oss/">Website</a> ·
+  <a href="https://scrawl.hacklee.dev/">Website</a> ·
   <a href="#run-your-own">Run your own</a>
 </p>
 
