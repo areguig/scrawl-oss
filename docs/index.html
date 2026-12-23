@@ -7,11 +7,15 @@
   <meta name="description" content="Your AI agent makes a page, you get a link. Open source, MIT. Run it on Cloudflare's free plan, with Docker or on Coolify.">
   <meta property="og:title" content="Scrawl: open-source scratchpad for AI agents">
   <meta property="og:description" content="Your AI agent makes a page, you get a link. Run your own on Cloudflare, Docker or Coolify.">
-  <meta property="og:image" content="https://areguig.github.io/scrawl-oss/screenshot.png">
+  <meta property="og:image" content="https://scrawl.hacklee.dev/screenshot.png">
+  <meta property="og:url" content="https://scrawl.hacklee.dev/">
+  <link rel="canonical" href="https://scrawl.hacklee.dev/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="home.css">
   <style>
+    .page .hacklee { margin-left: 4px; background: #ffb547; color: #0b0c0e; font: 700 12px/1.6 var(--mono); letter-spacing: 0; padding: 1px 8px; text-decoration: none; }
+    .page .hacklee:hover { background: #ffc76e; }
     .actions { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-6); align-items: center; }
     .page a.btn-main, .page a.btn-alt { display: inline-flex; align-items: center; padding: var(--s-3) var(--s-5); border-radius: 999px; font-weight: 600; text-decoration: none; }
     .page a.btn-main { background: var(--accent); color: var(--accent-ink); }
@@ -29,7 +33,7 @@
 <body>
 <div class="page">
   <nav class="nav">
-    <span class="nav-logo"><span class="nav-mark" aria-hidden="true"></span>Scrawl</span>
+    <span class="nav-logo"><span class="nav-mark" aria-hidden="true"></span>Scrawl <a class="hacklee" href="https://hacklee.dev/" title="More tools by hacklee">hacklee</a></span>
     <a class="nav-link" href="https://github.com/areguig/scrawl-oss">GitHub</a>
   </nav>
 
@@ -82,7 +86,7 @@ docker compose up -d</code></pre></div>
     <p class="note">For a public instance, give each page its own subdomain with a wildcard domain. The <a href="https://github.com/areguig/scrawl-oss#one-subdomain-per-page">README explains how</a>, along with all settings.</p>
   </section>
 
-  <footer class="footer"><span>MIT licence</span><span class="footer-links"><a href="https://github.com/areguig/scrawl-oss">GitHub</a><a href="https://scrawls.dev">scrawls.dev</a></span></footer>
+  <footer class="footer"><span>MIT licence</span><span class="footer-links"><a href="https://github.com/areguig/scrawl-oss">GitHub</a><a href="https://scrawls.dev">scrawls.dev</a><a href="https://hacklee.dev/">hacklee.dev</a></span></footer>
 </div>
 </body>
 </html>
